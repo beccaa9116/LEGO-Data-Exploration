@@ -1,4 +1,4 @@
-# 🧱 LEGO Data Analysis — Exploring Themes, Colors, and Complexity 💛
+# 💛 LEGO Data Analysis — Exploring Themes, Colors, and Complexity 
 
 This project explores **LEGO’s design evolution** using open data from the [Rebrickable Datasets](https://rebrickable.com/downloads/).  
 Through a mix of data analysis, storytelling, and visualization, it uncovers how LEGO sets have grown in **complexity**, how **colors** define design language, and how iconic themes like **Harry Potter** shape creative trends.
@@ -49,23 +49,3 @@ All data was obtained from [Rebrickable’s public dataset downloads](https://re
 - A handful of **core colors and pieces** dominate across thousands of sets, reflecting design efficiency.  
 - The **Harry Potter** theme shows clear surges in releases aligned with film launches, and its palette leans toward **dark, muted tones** — echoing Hogwarts’ aesthetic.  
 - LEGO’s creative strategy balances **standardization** (reuse and compatibility) with **innovation** (theme diversity and evolving design).
-
----
-
-## 🪄 Example Visuals
-| Analysis | Example |
-|-----------|----------|
-| Rarest Colors | ![Rarest Colors](docs/rarest_colors.png) |
-| Set Complexity Over Time | ![Complexity Over Time](docs/complexity_trend.png) |
-| Harry Potter Palette | ![Harry Potter Colors](docs/hp_palette.png) |
-
-> *(Note: If running locally, plots are generated dynamically — no image files required.)*
-
----
-
-## ⚙️ How to Run the Notebook
-
-1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/beccaa9116/lego-data-analysis.git
-   cd lego-data-analysis
